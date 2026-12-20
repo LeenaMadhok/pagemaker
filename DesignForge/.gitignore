@@ -1,0 +1,3 @@
+venv/
+cmd.txt
+pytest.ini
